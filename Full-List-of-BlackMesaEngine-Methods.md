@@ -11,18 +11,22 @@ Based on my analysis of the Black Mesa Qt/QML UI codebase, here is a comprehensi
 
 ## Console Variable Methods
 - `getConsoleVariableAsInt(string cvarName)` - used to _get_ integer value from specified console variable.
+
 Instant: `subs = BlackMesaEngine.getConsoleVariableAsInt("cc_subtitles")`.
 
 
 - `setConsoleVariableAsInt(string cvarName, int value)` - used to _set_ integer value for specified console variable.
+
 Instant: `BlackMesaEngine.setConsoleVariableAsInt("closecaption", cc)`).
 
 
 - `getConsoleVariableAsBoolean(string cvarName)`- used to _get_ boolean value from specified console variable. 
+
 Instant: `unlocked = BlackMesaEngine.getConsoleVariableAsBoolean("mat_unlock_gfx_highend_unsupported")`, also often used for conditions. 
 
 
 - `setConsoleVariableAsBoolean(string cvarName, boolean value)` - used to _set_ boolean value for specified console variable. 
+
 Instant: `BlackMesaEngine.setConsoleVariableAsBoolean("mp_teamplay", JSON.parse(teamsModel.value))`), referenced but not directly shown in citations.
 
 ## Command Execution Methods
