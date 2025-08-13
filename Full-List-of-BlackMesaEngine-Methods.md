@@ -11,7 +11,6 @@ Based on my analysis of the Black Mesa Qt/QML UI codebase, here is a comprehensi
 
 ## Console Variable Methods
 - `getConsoleVariableAsInt()`
-- `getConsoleVariableAsBoolean()`
 - `setConsoleVariableAsInt()`
 - `setConsoleVariableAsBoolean()` (referenced but not directly shown in citations)
 
