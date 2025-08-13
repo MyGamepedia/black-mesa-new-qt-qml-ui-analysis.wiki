@@ -25,6 +25,22 @@ Instant: _unlocked = BlackMesaEngine.getConsoleVariableAsBoolean("mat_unlock_gfx
 - `setConsoleVariableAsBoolean(string cvarName, boolean value)` - used to _set_ boolean value for specified console variable. 
 Instant: _BlackMesaEngine.setConsoleVariableAsBoolean("mp_teamplay", JSON.parse(teamsModel.value))_, referenced but not directly shown in citations.
 
+
+- `getConsoleVariableAsFloat(string cvarName)`- used to _get_ float value from specified console variable. 
+Instant: _var setting = BlackMesaEngine.getConsoleVariableAsFloat("in_look_yaw_sensitivity")_, also often used for conditions. 
+
+
+- `setConsoleVariableAsFloat(string cvarName, float value)` - used to _set_ float value for specified console variable. 
+Instant: _BlackMesaEngine.setConsoleVariableAsFloat("in_look_yaw_sensitivity", -Number(value))_, referenced but not directly shown in citations.
+
+
+- `getConsoleVariableAsString(string cvarName)`- used to _get_ string value from specified console variable. 
+Instant: _return BlackMesaEngine.getConsoleVariableAsString("cc_lang")_, also often used for conditions. 
+
+
+- `setConsoleVariableAsString(string cvarName, string value)` - used to _set_ string value for specified console variable. 
+Instant: _BlackMesaEngine.setConsoleVariableAsString(model.cvar, value)_, referenced but not directly shown in citations.
+
 ## Command Execution Methods
 - `executeClientCommandUnrestricted()`
 - `executeClientCommand()`
